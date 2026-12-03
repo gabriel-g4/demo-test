@@ -7,4 +7,9 @@ class CalculatorTest {
     void addsTwoNumbers() {
         assertEquals(4, 2 + 2);
     }
+
+    @Test
+    void subtractsTwoNumbers() {
+    	assertEquals(1, 3 - 2);
+    }
 }
