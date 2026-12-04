@@ -11,6 +11,7 @@ class CalculatorTest {
     }
 
     @Test
+    @Tag("regression")
     void subtractsTwoNumbers() {
     	assertEquals(1, 3 - 2);
     }
